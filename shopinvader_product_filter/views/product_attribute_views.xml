@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <record id="product_attribute_view_form_filter" model="ir.ui.view">
+        <field name="name">product.attribute.form.filter</field>
+        <field name="model">product.attribute</field>
+        <field name="inherit_id" ref="product.product_attribute_view_form" />
+        <field name="arch" type="xml">
+            <field name="create_variant" position="after">
+                <field name="is_filterable" />
+                <field name="filter_key" readonly="1" invisible="not is_filterable" />
+            </field>
+        </field>
+    </record>
+</odoo>
